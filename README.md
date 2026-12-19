@@ -13,8 +13,6 @@
 </p>
 
 <p align="center">
-  <a href="https://renewableassetfaultanomalycopilot-production-1681132b.up.railway.app">Live Application</a>
-  &nbsp;•&nbsp;
   <a href="https://github.com/parveen1234567/renewable_asset_fault_anomaly_copilot">Source Code</a>
   &nbsp;•&nbsp;
   <a href="./docs/PROJECT_GUIDE.md">Detailed Project Guide</a>
